@@ -1,6 +1,6 @@
 # Instructions for AI assistants
 
-This file is for AI coding assistants (Claude Code, Codex and similar) helping someone install and use zeppmap, or working on its code. The user-facing documentation is in Czech ([README.md](README.md), [docs/](docs/)); the code, comments and program output are in English.
+This file is for AI coding assistants (Claude Code, Codex and similar) helping someone install and use zeppmap, or working on its code. The user-facing documentation is in Czech ([README.md](README.md), [docs/](docs/)), with an English version of the README in [README.en.md](README.en.md); the code, comments and program output are in English. Answer the user in their own language.
 
 ## What the tool does
 

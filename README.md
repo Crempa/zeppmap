@@ -1,5 +1,7 @@
 # zeppmap
 
+**Česky** · [English](README.en.md)
+
 Turistické značky, cyklotrasy a lanovky v offline mapě hodinek Amazfit se Zepp OS.
 
 > [!WARNING]
